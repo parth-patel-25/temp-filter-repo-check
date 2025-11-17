@@ -4,3 +4,4 @@ console.log("Line 4");
 console.log("Line 5");
 
 console.log("Line 6");
+console.log("Line 7");
